@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<!-- The business section is switched on here: set data-business="off" to hide it. -->
+<html lang="en" data-business="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GaiaTree: reliable AI on the computer you already own</title>
+<meta name="description" content="GaiaTree is a free, open-source program. Claude Code builds your job once as a tree of small, tested steps; a small local model runs it on your own PC.">
+<meta property="og:title" content="GaiaTree">
+<meta property="og:description" content="Build it once, run it forever: reliable AI on the computer you already own.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gaiatree.ai/">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">GaiaTree</a>
+  <nav aria-label="Main">
+    <a href="#how">How it works</a>
+    <a href="measured.html">Measured</a>
+    <a href="#safe">Safety</a>
+    <a href="https://github.com/gaiatree-ai/gaiatree">GitHub</a>
+    <a class="btn b1" href="#get">Download free</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="band mint hero">
+  <div class="wrap">
+    <h1>Build it once, run it forever: reliable AI on the computer you already own.</h1>
+    <p class="lead">GaiaTree is a free, open-source program. You describe a job once. Claude Code grows it into a tree of small, tested steps. After that, a small AI model on your own PC walks the tree every time the job runs, with no Claude needed.</p>
+    <div class="row">
+      <a class="btn b1" href="https://github.com/gaiatree-ai/gaiatree/releases/tag/v0.2.0-alpha">Download v0.2.0-alpha, free</a>
+      <a class="btn b2" href="#how">How it works</a>
+    </div>
+    <p class="small" style="margin-top:14px">Alpha for Windows 10 and 11. Open source under Apache 2.0. Expect rough edges.</p>
+  </div>
+</section>
+
+<div class="mint tree-wrap" aria-labelledby="tree-cap">
+  <svg class="tree wide" viewBox="0 0 1000 490" role="img" aria-labelledby="tree-cap">
+    <g class="root"><rect x="260" y="8" width="480" height="70" rx="12"/><text x="500" y="37" text-anchor="middle" font-size="17" font-weight="700">Your job, typed once</text><text class="sub" x="500" y="61" text-anchor="middle">Each morning: read new files in a folder, pull out the facts I track</text></g>
+    <path class="eg" data-seg="1" d="M500 78 V112"/>
+    <path class="eg" data-seg="2" d="M500 166 V202"/>
+    <path class="eg" data-seg="3" d="M500 256 C500 282 390 274 390 300"/>
+    <path class="eg" d="M500 256 C500 282 710 274 710 300"/>
+    <path class="eg" data-seg="4" d="M390 354 V400"/>
+    <path class="eg" data-seg="5" d="M495 427 H525"/>
+    <path class="eg" data-seg="6" d="M735 427 H765"/>
+    <text class="lab" x="285" y="293">A: yes</text><text class="lab" x="605" y="293">B: no</text>
+    <g class="cd" data-step="1"><rect x="395" y="112" width="210" height="54" rx="10"/><text class="k" x="500" y="133" text-anchor="middle">Tool, Claude wrote it</text><text class="n" x="500" y="154" text-anchor="middle">List the new files</text><g class="tb" transform="translate(601 116)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="cd" data-step="2"><rect x="395" y="202" width="210" height="54" rx="10"/><text class="k" x="500" y="223" text-anchor="middle">Pick, local model</text><text class="n" x="500" y="244" text-anchor="middle">Any new files?</text><g class="tb" transform="translate(601 206)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="cd" data-step="3"><rect x="285" y="300" width="210" height="54" rx="10"/><text class="k" x="390" y="321" text-anchor="middle">Tool, ready-made</text><text class="n" x="390" y="342" text-anchor="middle">One file at a time</text><g class="tb" transform="translate(491 304)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="cd side"><rect x="605" y="300" width="210" height="54" rx="10"/><text class="k" x="710" y="321" text-anchor="middle">Tool, Claude wrote it</text><text class="n" x="710" y="342" text-anchor="middle">Note: nothing new</text><g class="tb" transform="translate(811 304)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="cd" data-step="4"><rect x="285" y="400" width="210" height="54" rx="10"/><text class="k" x="390" y="421" text-anchor="middle">Write, local model</text><text class="n" x="390" y="442" text-anchor="middle">Fill the fact fields</text><g class="tb" transform="translate(491 404)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="cd" data-step="5"><rect x="525" y="400" width="210" height="54" rx="10"/><text class="k" x="630" y="421" text-anchor="middle">Tool, ready-made</text><text class="n" x="630" y="442" text-anchor="middle">Check against limits</text><g class="tb" transform="translate(731 404)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="cd" data-step="6"><rect x="765" y="400" width="210" height="54" rx="10"/><text class="k" x="870" y="421" text-anchor="middle">Tool, ready-made</text><text class="n" x="870" y="442" text-anchor="middle">Save the facts</text><g class="tb" transform="translate(971 404)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="dl">
+      <rect class="panel" x="20" y="112" width="232" height="206" rx="10"/>
+      <text class="t" x="38" y="140">Done-list</text>
+      <g data-done="1"><rect class="bx" x="38" y="158" width="13" height="13" rx="2"/><path class="ck" d="M40 164 l3.5 3.5 l6 -7"/><text class="i" x="60" y="170">List the new files</text></g>
+      <g data-done="2"><rect class="bx" x="38" y="182" width="13" height="13" rx="2"/><path class="ck" d="M40 188 l3.5 3.5 l6 -7"/><text class="i" x="60" y="194">Any new files? A</text></g>
+      <g data-done="3"><rect class="bx" x="38" y="206" width="13" height="13" rx="2"/><path class="ck" d="M40 212 l3.5 3.5 l6 -7"/><text class="i" x="60" y="218">One file at a time</text></g>
+      <g data-done="4"><rect class="bx" x="38" y="230" width="13" height="13" rx="2"/><path class="ck" d="M40 236 l3.5 3.5 l6 -7"/><text class="i" x="60" y="242">Fill the fact fields</text></g>
+      <g data-done="5"><rect class="bx" x="38" y="254" width="13" height="13" rx="2"/><path class="ck" d="M40 260 l3.5 3.5 l6 -7"/><text class="i" x="60" y="266">Check against limits</text></g>
+      <g data-done="6"><rect class="bx" x="38" y="278" width="13" height="13" rx="2"/><path class="ck" d="M40 284 l3.5 3.5 l6 -7"/><text class="i" x="60" y="290">Save the facts</text></g>
+    </g>
+    <text class="note" x="990" y="130" text-anchor="end">Claude builds every card once,</text>
+    <text class="note" x="990" y="150" text-anchor="end">and each one gets its own tests</text>
+    <text class="note" x="20" y="482">Your local model walks one path, one small question at a time, and ticks each step off.</text>
+  </svg>
+
+  <svg class="tree tall" viewBox="0 0 360 700" role="img" aria-labelledby="tree-cap">
+    <g class="root"><rect x="10" y="8" width="340" height="86" rx="12"/><text x="180" y="36" text-anchor="middle" font-size="17" font-weight="700">Your job, typed once</text><text class="sub" x="180" y="60" text-anchor="middle">Each morning: read new files in a</text><text class="sub" x="180" y="80" text-anchor="middle">folder, pull out the facts I track</text></g>
+    <path class="eg" data-seg="1" d="M180 94 V124"/>
+    <path class="eg" data-seg="2" d="M180 178 V208"/>
+    <path class="eg" data-seg="3" d="M180 262 C180 285 92 278 92 300"/>
+    <path class="eg" d="M180 262 C180 285 268 278 268 300"/>
+    <path class="eg" data-seg="4" d="M92 354 V384"/>
+    <path class="eg" data-seg="5" d="M92 438 V468"/>
+    <path class="eg" data-seg="6" d="M92 522 V552"/>
+    <text class="lab" x="10" y="293">A: yes</text><text class="lab" x="350" y="293" text-anchor="end">B: no</text>
+    <g class="cd" data-step="1"><rect x="80" y="124" width="200" height="54" rx="10"/><text class="k" x="180" y="145" text-anchor="middle">Tool, Claude wrote it</text><text class="n" x="180" y="166" text-anchor="middle">List the new files</text><g class="tb" transform="translate(276 128)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="cd" data-step="2"><rect x="80" y="208" width="200" height="54" rx="10"/><text class="k" x="180" y="229" text-anchor="middle">Pick, local model</text><text class="n" x="180" y="250" text-anchor="middle">Any new files?</text><g class="tb" transform="translate(276 212)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="cd" data-step="3"><rect x="10" y="300" width="165" height="54" rx="10"/><text class="k" x="92" y="321" text-anchor="middle">Tool, ready-made</text><text class="n" x="92" y="342" text-anchor="middle">One file at a time</text><g class="tb" transform="translate(171 304)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="cd side"><rect x="185" y="300" width="165" height="54" rx="10"/><text class="k" x="267" y="321" text-anchor="middle">Tool, Claude wrote it</text><text class="n" x="267" y="342" text-anchor="middle">Note: nothing new</text><g class="tb" transform="translate(346 304)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="cd" data-step="4"><rect x="10" y="384" width="165" height="54" rx="10"/><text class="k" x="92" y="405" text-anchor="middle">Write, local model</text><text class="n" x="92" y="426" text-anchor="middle">Fill the fact fields</text><g class="tb" transform="translate(171 388)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="cd" data-step="5"><rect x="10" y="468" width="165" height="54" rx="10"/><text class="k" x="92" y="489" text-anchor="middle">Tool, ready-made</text><text class="n" x="92" y="510" text-anchor="middle">Check against limits</text><g class="tb" transform="translate(171 472)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="cd" data-step="6"><rect x="10" y="552" width="165" height="54" rx="10"/><text class="k" x="92" y="573" text-anchor="middle">Tool, ready-made</text><text class="n" x="92" y="594" text-anchor="middle">Save the facts</text><g class="tb" transform="translate(171 556)"><circle r="9"/><path d="M-4 0 l3 3 l5 -6"/></g></g>
+    <g class="dl">
+      <rect class="panel" x="185" y="384" width="165" height="222" rx="10"/>
+      <text class="t" x="197" y="410">Done-list</text>
+      <g data-done="1"><rect class="bx" x="197" y="430" width="13" height="13" rx="2"/><path class="ck" d="M199 436 l3.5 3.5 l6 -7"/><text class="i" x="216" y="442">List the new files</text></g>
+      <g data-done="2"><rect class="bx" x="197" y="456" width="13" height="13" rx="2"/><path class="ck" d="M199 462 l3.5 3.5 l6 -7"/><text class="i" x="216" y="468">Any new files? A</text></g>
+      <g data-done="3"><rect class="bx" x="197" y="482" width="13" height="13" rx="2"/><path class="ck" d="M199 488 l3.5 3.5 l6 -7"/><text class="i" x="216" y="494">One file at a time</text></g>
+      <g data-done="4"><rect class="bx" x="197" y="508" width="13" height="13" rx="2"/><path class="ck" d="M199 514 l3.5 3.5 l6 -7"/><text class="i" x="216" y="520">Fill the fact fields</text></g>
+      <g data-done="5"><rect class="bx" x="197" y="534" width="13" height="13" rx="2"/><path class="ck" d="M199 540 l3.5 3.5 l6 -7"/><text class="i" x="216" y="546">Check against limits</text></g>
+      <g data-done="6"><rect class="bx" x="197" y="560" width="13" height="13" rx="2"/><path class="ck" d="M199 566 l3.5 3.5 l6 -7"/><text class="i" x="216" y="572">Save the facts</text></g>
+    </g>
+    <text class="note" x="10" y="640">Claude builds every card once, and</text>
+    <text class="note" x="10" y="660">each one gets its own tests. Your local</text>
+    <text class="note" x="10" y="680">model walks one path and ticks it off.</text>
+  </svg>
+  <p class="caption"><button class="walk" type="button" id="walk" aria-pressed="false">Pause the walk</button></p>
+  <p class="caption small" id="tree-cap">A job drawn the way GaiaTree builds it: a tree of cards. Claude writes every card once, and a separate pass writes its tests. Your local model then walks one path, answering one small question at a time, and keeps a done-list. The job shown is a made-up example: GaiaTree ships with no jobs and builds only what you type.</p>
+</div>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="g3">
+      <div class="step"><span class="num">1</span><h3>Add a job</h3><p>Describe it in plain words, or point GaiaTree at a folder a Claude Code session works in. GaiaTree only reads that folder.</p></div>
+      <div class="step"><span class="num">2</span><h3>Claude lists what it does</h3><p>Using your own Claude Code sign-in, Claude lists the parts of the job. You tick the ones you want built.</p></div>
+      <div class="step"><span class="num">3</span><h3>Claude builds the cards</h3><p>Cards your local model answers (a pick, a short piece of writing, a few named fields), tool steps in small Python, and stops that wait for your yes.</p></div>
+      <div class="step"><span class="num">4</span><h3>A separate pass writes tests</h3><p>A second Claude pass writes tests without seeing how the cards were built. Your own local model runs them. Failures go back to the builder, up to three rounds.</p></div>
+      <div class="step"><span class="num">5</span><h3>Your PC runs it</h3><p>Type a request or set it on a loop. The local model picks the path and the next step on each card. A step that needs you stops and asks.</p></div>
+      <div class="step"><span class="num">6</span><h3>Something breaks later?</h3><p>The run stops at that card. Try the step again, start over, or call Claude back to fix just that one card.</p></div>
+    </div>
+    <div class="aside">
+      <h3>Already work in Claude Code?</h3>
+      <p style="margin:0">The compiler is a Claude Code skill: point your own Claude at a program you have, and it rebuilds it as a GaiaTree job that runs on your local model with no dashboard. <a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/COMPILER.md">Read about the compiler</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band forest" id="proof">
+  <div class="wrap g2">
+    <div>
+      <h2 style="color:#fff">Proof, not promises</h2>
+      <p>Small local models invent facts when you hand them a whole job, but they pass narrow, checked steps. So code does the dates, the counting and the table work, and the model answers small questions.</p>
+      <p>Same 9B model, same 8 GB graphics card, a made-up dues list of 30 rows: what is due this week and what is overdue.</p>
+      <div class="meter"><div class="lab"><span>Piece by piece, the GaiaTree way</span><span>14 of 14 right, none wrong</span></div><div class="track"><div class="ok" style="width:50%"></div></div></div>
+      <div class="meter"><div class="lab"><span>The whole task in one request</span><span>10 to 11 right, 14 wrong added</span></div><div class="track"><div class="ok" style="width:37.5%"></div><div class="bad" style="width:50%"></div></div></div>
+      <div class="key small"><span><i style="background:#4fae76"></i>right answers</span><span><i style="background:#D6453D"></i>wrong answers added</span></div>
+      <p class="small" style="margin-top:14px">Measured December 4, 2026 on one desktop, five rounds each way, on a made-up job with an answer key. Where a task was only reading short items, both ways scored the same.</p>
+    </div>
+    <div>
+      <p class="stat">69 to 75 of 75</p>
+      <p>saved tests passed by a 9B model on a graphics card, through Lemonade and Ollama.</p>
+      <p class="stat">71 to 74 of 75</p>
+      <p>on the processor alone, with no graphics card.</p>
+      <p class="small">One PC, one family of models, made-up jobs. A first measurement, not a benchmark.</p>
+      <a class="btn b2" href="measured.html">See every number and its limits</a>
+    </div>
+  </div>
+</section>
+
+<section class="band mint" id="runs">
+  <div class="wrap g2">
+    <div>
+      <h2>Runs on the PC you have</h2>
+      <ul class="ticks">
+        <li>Tested on an 8 GB graphics card, and on the processor alone</li>
+        <li>Built to fit PCs with 16 GB of RAM (est.: memory measured on a larger PC, not yet run on a 16 GB one)</li>
+        <li>Windows 10 and 11 today. Linux and macOS are not tested yet</li>
+        <li>Runs its models through Lemonade, AMD's local AI server, or Ollama</li>
+        <li>Python 3.10 or newer, with no extra Python packages</li>
+      </ul>
+    </div>
+    <div>
+      <h2>What you need</h2>
+      <ul class="ticks">
+        <li>Python 3.10 or newer and a model server: Lemonade or Ollama</li>
+        <li>Claude Code, installed and signed in with your own account, for building and fixing jobs only</li>
+        <li>No Claude API key and no GaiaTree account</li>
+        <li>While Claude builds a job, what it reads on your computer is sent to Claude in the cloud. Running a finished job does not use Claude</li>
+        <li>A finished job runs with no Claude. With a local model server and local tools, it runs with no cloud at all</li>
+      </ul>
+      <p class="small" style="margin-top:12px">This alpha is our entry for AMD's <a href="https://github.com/lemonade-sdk/lemonade">Lemonade</a> Developer Challenge.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="safe">
+  <div class="wrap g2">
+    <div>
+      <h2>Tested, not trusted</h2>
+      <p>The trust moves from the model to the structure around it. What you can check before you trust a job:</p>
+      <a class="btn b2" href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/SAFETY.md">What keeps it safe, in full</a>
+    </div>
+    <ul class="ticks">
+      <li>The local model can only select a move the card already allows. Its answer is never run as code.</li>
+      <li>The job is checked at the start of every run, and each card shows its size (est.) before it runs.</li>
+      <li>A job can be run before it is validated. The dashboard shows its state (validated, stale, validated with gaps, or not validated) and any gaps, so check it before you run.</li>
+      <li>Claude is told to put a stop for your yes before any step that changes something outside your PC. The program warns when one is missing.</li>
+      <li>Built tools may write only inside the job's work folder and folders you grant, and cannot use the network unless you grant it. They can still read files anywhere on the computer. It is a guard against honest mistakes, not a sandbox.</li>
+      <li>The web step does not click, type, submit or sign in, and hands on pages only from the sites you allow for that job. That list is not a network filter: a redirect or a page's own scripts can still reach other sites, and page scripts can change something in an account you are signed in to. You sign in yourself; it never types a password.</li>
+      <li>The dashboard listens on your own computer only.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band mint" id="uses">
+  <div class="wrap g2">
+    <div>
+      <h2>For work that repeats</h2>
+      <p>Jobs that come back every day or week, on a schedule if you like. For example:</p>
+    </div>
+    <ul class="uses">
+      <li>Read the new files in a folder each morning and pull out the facts you track</li>
+      <li>Read a list of web pages you allow and write a short dated summary</li>
+      <li>Sort what comes in and draft the replies, with a stop for your yes before anything is sent</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="get">
+  <div class="wrap g2">
+    <div>
+      <h2>Get GaiaTree, free</h2>
+      <p>The whole program, open source under Apache 2.0. Read it, run it, change it.</p>
+      <div class="row" style="justify-content:flex-start">
+        <a class="btn b1" href="https://github.com/gaiatree-ai/gaiatree/releases/tag/v0.2.0-alpha">Download v0.2.0-alpha</a>
+        <a class="btn b2" href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/INSTALL.md">Setup guide</a>
+      </div>
+      <p class="small" style="margin-top:14px">No git? Download the zip from the release page, unzip it, open PowerShell in the folder that holds install.ps1 and run the last line only. Start it afterwards with start.cmd.</p>
+    </div>
+    <div class="term">
+      <button class="copy" type="button" data-copy="qs">Copy</button>
+<pre id="qs">git clone https://github.com/gaiatree-ai/gaiatree
+cd gaiatree
+powershell -ExecutionPolicy Bypass -File install.ps1</pre>
+    </div>
+  </div>
+</section>
+
+<section class="band mint business" id="business">
+  <div class="wrap">
+  <h2>Free for the public, help for businesses</h2>
+  <div class="g2">
+    <div class="price-card">
+      <h3>Free for everyone</h3>
+      <p style="margin:0">The program stays free and open source for the public.</p>
+    </div>
+    <div class="price-card">
+      <h3>For businesses</h3>
+      <p style="margin:0">Builds done for you, monthly modules that keep a job working, and consulting if you want it. Details and prices coming soon.</p>
+    </div>
+  </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">GaiaTree</a>
+      <p class="small">Build it once, run it forever: reliable AI on the computer you already own.</p>
+      <p class="small">GaiaTree is a trademark of GaiaMP Holdings LLC. Code under the Apache License 2.0. This site sets no cookies and loads nothing from other sites.</p>
+    </div>
+    <div>
+      <h3>Docs</h3>
+      <ul>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/HOW_IT_WORKS.md">How it works</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/INSTALL.md">Setup</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/SETTINGS.md">Settings</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/COMPILER.md">The compiler</a></li>
+        <li><a href="measured.html">Measured so far</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Project</h3>
+      <ul>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree">GitHub</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/releases">Releases</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/CONTRIBUTING.md">Contributing</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/SECURITY.md">Security</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/LICENSE">License</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

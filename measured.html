@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GaiaTree: measured so far</title>
+<meta name="description" content="What GaiaTree v0.2.0-alpha was measured to do on one desktop, December 4, 2026: saved tests by model and runtime, and piece by piece against the whole task in one request.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">GaiaTree</a>
+  <nav aria-label="Main">
+    <a href="index.html#how">How it works</a>
+    <a href="measured.html" aria-current="page">Measured</a>
+    <a href="index.html#safe">Safety</a>
+    <a href="https://github.com/gaiatree-ai/gaiatree">GitHub</a>
+    <a class="btn b1" href="index.html#get">Download free</a>
+  </nav>
+</div></header>
+
+<main class="band">
+<article class="doc">
+  <h1 style="margin:0 0 14px;max-width:none;text-align:left">Measured so far</h1>
+  <p class="lead" style="margin:0 0 10px;text-align:left">Everything here was measured on one desktop (Intel i7-12700KF, 64 GB RAM, an RTX 3070 with 8 GB and a TITAN V with 12 GB) on December 4, 2026. It is a first measurement, not a benchmark: one PC, one family of models, made-up jobs.</p>
+  <p class="small">Source, with the method and the full limits: <a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/MEASUREMENTS.md">docs/MEASUREMENTS.md</a> in the GaiaTree repository.</p>
+
+  <h2>In short</h2>
+  <p>A 9B model passed 69 to 75 of 75 saved tests on a graphics card (Lemonade and Ollama) at 0.15 to 0.5 seconds a card, and 71 to 74 on the processor alone. On an 8 GB card, piece by piece beat the whole task in one request wherever the task needed dates, counting or a table.</p>
+
+  <h2>The saved tests, by model and runtime</h2>
+  <p>75 saved tests from two made-up jobs. Each test is one card answered by the local model and judged by fixed rules: did it pick an allowed move, the right line, a short enough text. Same tests and settings on every row.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Local model</th><th>Runtime</th><th>Runs on</th><th class="n">Tests passed (of 75)</th><th class="n">Seconds per card: pick / write</th><th>Memory it took</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Local model">Qwen 3.5 9B (q4)</td><td data-l="Runtime">Ollama</td><td data-l="Runs on">Graphics card, TITAN V 12 GB</td><td class="n" data-l="Tests passed (of 75)">75</td><td class="n" data-l="Seconds per card: pick / write">0.4 / 0.5</td><td data-l="Memory it took">5.6 GB on the card</td></tr>
+      <tr><td data-l="Local model">Qwen 3.5 9B (q4)</td><td data-l="Runtime">Lemonade, CUDA</td><td data-l="Runs on">Graphics card, RTX 3070 8 GB</td><td class="n" data-l="Tests passed (of 75)">69</td><td class="n" data-l="Seconds per card: pick / write">0.15 / 0.34</td><td data-l="Memory it took">5.3 GB on the card, 5.7 GB RAM</td></tr>
+      <tr><td data-l="Local model">Qwen 3.5 9B (q4)</td><td data-l="Runtime">Lemonade, Vulkan</td><td data-l="Runs on">Graphics card, TITAN V 12 GB</td><td class="n" data-l="Tests passed (of 75)">71</td><td class="n" data-l="Seconds per card: pick / write">0.28 / 0.49</td><td data-l="Memory it took">5.1 GB on the card, 10.5 GB RAM</td></tr>
+      <tr><td data-l="Local model">Qwen 3.5 9B (q4)</td><td data-l="Runtime">Lemonade, CPU</td><td data-l="Runs on">Processor only, 20 threads</td><td class="n" data-l="Tests passed (of 75)">71</td><td class="n" data-l="Seconds per card: pick / write">1.2 / 3.6</td><td data-l="Memory it took">8.6 GB RAM</td></tr>
+      <tr><td data-l="Local model">Qwen 3.5 9B (q4)</td><td data-l="Runtime">Ollama</td><td data-l="Runs on">Processor only, 4 threads</td><td class="n" data-l="Tests passed (of 75)">74</td><td class="n" data-l="Seconds per card: pick / write">6.4 / 5.4</td><td data-l="Memory it took">6.2 GB RAM</td></tr>
+      <tr><td data-l="Local model">Qwen 3.5 4B</td><td data-l="Runtime">Ollama</td><td data-l="Runs on">Graphics card</td><td class="n" data-l="Tests passed (of 75)">70</td><td class="n" data-l="Seconds per card: pick / write">0.25 / 0.52</td><td data-l="Memory it took">3.1 GB on the card</td></tr>
+      <tr><td data-l="Local model">Qwen 3.5 4B</td><td data-l="Runtime">Ollama</td><td data-l="Runs on">Processor only, 4 threads</td><td class="n" data-l="Tests passed (of 75)">69</td><td class="n" data-l="Seconds per card: pick / write">3.5 / 3.9</td><td data-l="Memory it took">3.2 GB RAM</td></tr>
+      <tr><td data-l="Local model">Qwen 3.5 2B</td><td data-l="Runtime">Ollama</td><td data-l="Runs on">Processor only, 20 threads</td><td class="n" data-l="Tests passed (of 75)">59</td><td class="n" data-l="Seconds per card: pick / write">2.1 / 1.8</td><td data-l="Memory it took">2.4 GB RAM</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="small">Times are the median per test. They leave out the time to load the model and include up to three tries at an answer. Processor-only timings were noisy because the machine was doing other work; the four-thread rows are clean reruns.</p>
+  <ul>
+    <li><b>No graphics card and 16 GB of RAM:</b> the 4B (3.2 GB) and the 9B (6.2 GB) should both fit (est.). We did not run on a 16 GB PC; the fit comes from memory use measured on the 64 GB PC. Held to 4 processor threads, a card takes about 3.5 to 6.5 seconds, so a job should run in minutes where a graphics card takes seconds (est.).</li>
+    <li><b>Smallest model:</b> the 2B passed 59 and got 10 of 26 picks wrong on the graphics card and 11 of 26 on the processor, so the 4B is the smallest model we would run a job on.</li>
+    <li><b>Lemonade and Ollama:</b> the same 9B weights passed 69 to 71 on Lemonade and 75 on Ollama. The misses are write cards (and one pick on CUDA). The cause is not found yet; the two runtimes format the chat differently. A job's tests run on your own runtime before it is called validated, so a card that misses on your setup shows up there.</li>
+  </ul>
+
+  <h2>Piece by piece against the whole task in one request</h2>
+  <p>The same model (Qwen 3.5 9B, q4) on the same card (RTX 3070, 8 GB). A made-up job with an answer key: a club's inbox of 12 short notes and a dues list of 30 rows.</p>
+  <ul>
+    <li><b>Piece by piece:</b> the step tree the program built. Code does the dates, the counting and the table work; the model answers small cards. Context 4,096.</li>
+    <li><b>Whole:</b> one model card, called once, gets the raw input and all the rules and writes the complete result. Context 8,192, so everything fits with room to spare.</li>
+  </ul>
+  <p>Five rounds each way (three on Lemonade, two on Ollama); every run finished.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Task</th><th>Piece by piece</th><th>Whole</th><th>Seconds on Lemonade, piece / whole</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Task">Dues list, 30 rows: what is due this week and what is overdue</td><td data-l="Piece by piece">14 of 14 right, none wrong</td><td data-l="Whole">10 to 11 of 14 right, and 14 wrong ones added</td><td data-l="Seconds on Lemonade, piece / whole">2 / 3 to 4</td></tr>
+      <tr><td data-l="Task">Weekly summary with 4 counts</td><td data-l="Piece by piece">3 of 4 counts right</td><td data-l="Whole">0 of 4</td><td data-l="Seconds on Lemonade, piece / whole">5 to 6 / 6 to 9</td></tr>
+      <tr><td data-l="Task">Sort 12 notes (category, needs a reply)</td><td data-l="Piece by piece">21 of 24</td><td data-l="Whole">21 of 24</td><td data-l="Seconds on Lemonade, piece / whole">6 to 7 / 3</td></tr>
+      <tr><td data-l="Task">Pull 4 facts from each of 12 notes</td><td data-l="Piece by piece">47 of 48</td><td data-l="Whole">47 of 48</td><td data-l="Seconds on Lemonade, piece / whole">6 / 6 to 7</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3 style="margin-top:22px">How to read it</h3>
+  <ul>
+    <li>Where the task needs dates, counting or a table, piece by piece did better, although the whole request fit in memory easily.</li>
+    <li>Where the task is only reading short items, the two ways scored the same here, and the whole request was faster for sorting. A list step can hand out several items together for that case; a job's own tests have to show it costs no accuracy.</li>
+    <li>On a real job with a table of about 39,000 tokens, the whole request could not be loaded at all below a 65,536 context. Piece by piece never sent more than about 2,200 tokens in one call.</li>
+  </ul>
+  <h3>Limits</h3>
+  <p>One PC, one model, one made-up job; five rounds a way show that the result repeats, not how it spreads. The piece-by-piece tree is not perfect either: it said 7 notes need a reply where the answer key says 8.</p>
+  <p class="small">The repository's measurements page also covers how close each card's size estimate came to the model server's own count.</p>
+  <div class="row" style="justify-content:flex-start;margin-top:26px"><a class="btn b1" href="index.html#get">Get GaiaTree, free</a><a class="btn b2" href="index.html">Back to the home page</a></div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">GaiaTree</a>
+      <p class="small">Build it once, run it forever: reliable AI on the computer you already own.</p>
+      <p class="small">GaiaTree is a trademark of GaiaMP Holdings LLC. Code under the Apache License 2.0. This site sets no cookies and loads nothing from other sites.</p>
+    </div>
+    <div>
+      <h3>Docs</h3>
+      <ul>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/HOW_IT_WORKS.md">How it works</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/INSTALL.md">Setup</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/SETTINGS.md">Settings</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/COMPILER.md">The compiler</a></li>
+        <li><a href="measured.html">Measured so far</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Project</h3>
+      <ul>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree">GitHub</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/releases">Releases</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/CONTRIBUTING.md">Contributing</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/SECURITY.md">Security</a></li>
+        <li><a href="https://github.com/gaiatree-ai/gaiatree/blob/main/LICENSE">License</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
