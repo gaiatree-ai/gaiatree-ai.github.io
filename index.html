@@ -4,6 +4,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>GaiaTree: reliable AI on the computer you already own</title>
 <meta name="description" content="GaiaTree is a free, open-source program. Claude Code builds your job once as a tree of small, tested steps; a small local model runs it on your own PC.">
 <meta property="og:title" content="GaiaTree">
@@ -34,7 +36,7 @@
       <a class="btn b1" href="https://github.com/gaiatree-ai/gaiatree/releases/tag/v0.2.0-alpha">Download v0.2.0-alpha, free</a>
       <a class="btn b2" href="#how">How it works</a>
     </div>
-    <p class="small" style="margin-top:14px">Alpha for Windows 10 and 11. Open source under Apache 2.0. Expect rough edges.</p>
+    <p class="small mt">Alpha for Windows 10 and 11. Open source under Apache 2.0. Expect rough edges.</p>
   </div>
 </section>
 
@@ -119,7 +121,7 @@
     </div>
     <div class="aside">
       <h3>Already work in Claude Code?</h3>
-      <p style="margin:0">The compiler is a Claude Code skill: point your own Claude at a program you have, and it rebuilds it as a GaiaTree job that runs on your local model with no dashboard. <a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/COMPILER.md">Read about the compiler</a>.</p>
+      <p class="m0">The compiler is a Claude Code skill: point your own Claude at a program you have, and it rebuilds it as a GaiaTree job that runs on your local model with no dashboard. <a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/COMPILER.md">Read about the compiler</a>.</p>
     </div>
   </div>
 </section>
@@ -127,13 +129,13 @@
 <section class="band forest" id="proof">
   <div class="wrap g2">
     <div>
-      <h2 style="color:#fff">Proof, not promises</h2>
+      <h2>Proof, not promises</h2>
       <p>Small local models invent facts when you hand them a whole job, but they pass narrow, checked steps. So code does the dates, the counting and the table work, and the model answers small questions.</p>
       <p>Same 9B model, same 8 GB graphics card, a made-up dues list of 30 rows: what is due this week and what is overdue.</p>
-      <div class="meter"><div class="lab"><span>Piece by piece, the GaiaTree way</span><span>14 of 14 right, none wrong</span></div><div class="track"><div class="ok" style="width:50%"></div></div></div>
-      <div class="meter"><div class="lab"><span>The whole task in one request</span><span>10 to 11 right, 14 wrong added</span></div><div class="track"><div class="ok" style="width:37.5%"></div><div class="bad" style="width:50%"></div></div></div>
-      <div class="key small"><span><i style="background:#4fae76"></i>right answers</span><span><i style="background:#D6453D"></i>wrong answers added</span></div>
-      <p class="small" style="margin-top:14px">Measured December 4, 2026 on one desktop, five rounds each way, on a made-up job with an answer key. Where a task was only reading short items, both ways scored the same.</p>
+      <div class="meter"><div class="lab"><span>Piece by piece, the GaiaTree way</span><span>14 of 14 right, none wrong</span></div><div class="track"><div class="ok w50"></div></div></div>
+      <div class="meter"><div class="lab"><span>The whole task in one request</span><span>10 to 11 right, 14 wrong added</span></div><div class="track"><div class="ok w375"></div><div class="bad w50"></div></div></div>
+      <div class="key small"><span><i class="sw-ok"></i>right answers</span><span><i class="sw-bad"></i>wrong answers added</span></div>
+      <p class="small mt">Measured December 4, 2026 on one desktop, five rounds each way, on a made-up job with an answer key. Where a task was only reading short items, both ways scored the same.</p>
     </div>
     <div>
       <p class="stat">69 to 75 of 75</p>
@@ -167,7 +169,7 @@
         <li>While Claude builds a job, what it reads on your computer is sent to Claude in the cloud. Running a finished job does not use Claude</li>
         <li>A finished job runs with no Claude. With a local model server and local tools, it runs with no cloud at all</li>
       </ul>
-      <p class="small" style="margin-top:12px">This alpha is our entry for AMD's <a href="https://github.com/lemonade-sdk/lemonade">Lemonade</a> Developer Challenge.</p>
+      <p class="small mt">This alpha is our entry for AMD's <a href="https://github.com/lemonade-sdk/lemonade">Lemonade</a> Developer Challenge.</p>
     </div>
   </div>
 </section>
@@ -205,16 +207,35 @@
   </div>
 </section>
 
-<section class="band" id="get">
+<section class="band" id="routines">
+  <div class="wrap">
+    <h2>Eight free starter routines, coming in the next release</h2>
+    <p class="intro">Ready-made jobs that will ship free with every GaiaTree package. They are being built now and are not in v0.2.0-alpha. GaiaTree builds and tests each one itself, the same way it builds yours. They read and draft only: a person sends, and any file change works on copies.</p>
+    <ul class="routines">
+      <li><b>Morning briefing</b>Your calendar, weather, tasks and headlines on one page</li>
+      <li><b>Topic and news digest</b>A short digest from the feeds and public pages you list</li>
+      <li><b>Price and restock watch</b>Watches public product pages for price changes and restocks</li>
+      <li><b>Document filing</b>Names, tags and sorts the scans and PDFs in a folder</li>
+      <li><b>Downloads cleanup</b>Sorts files, finds duplicates and archives old ones. It moves copies and never deletes</li>
+      <li><b>Bills to a spreadsheet</b>Bills and receipts from PDFs or a bank CSV export, in one spreadsheet</li>
+      <li><b>Subscription audit</b>Recurring charges and price rises in a bank CSV export, with unsure items sent to you</li>
+      <li><b>Weekly meal plan</b>A meal plan and grocery list from your preferences and pantry list</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band mint" id="get">
   <div class="wrap g2">
     <div>
       <h2>Get GaiaTree, free</h2>
       <p>The whole program, open source under Apache 2.0. Read it, run it, change it.</p>
-      <div class="row" style="justify-content:flex-start">
+      <div class="row start">
         <a class="btn b1" href="https://github.com/gaiatree-ai/gaiatree/releases/tag/v0.2.0-alpha">Download v0.2.0-alpha</a>
         <a class="btn b2" href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/INSTALL.md">Setup guide</a>
       </div>
-      <p class="small" style="margin-top:14px">No git? Download the zip from the release page, unzip it, open PowerShell in the folder that holds install.ps1 and run the last line only. Start it afterwards with start.cmd.</p>
+      <p class="small mt">Release file gaiatree-0.2.0-alpha.zip, SHA-256:<br><code class="hash">910eea7505d9404f539a380c46b8a43d1ee78bfb1ddabe617d76ed7a9329ad25</code></p>
+      <p class="small">To check your copy in PowerShell: <code>Get-FileHash gaiatree-0.2.0-alpha.zip</code></p>
+      <p class="small">No git? Download the zip from the release page, unzip it, open PowerShell in the folder that holds install.ps1 and run the last line only. Start it afterwards with start.cmd.</p>
     </div>
     <div class="term">
       <button class="copy" type="button" data-copy="qs">Copy</button>
@@ -225,19 +246,47 @@ powershell -ExecutionPolicy Bypass -File install.ps1</pre>
   </div>
 </section>
 
+<section class="band" id="values">
+  <div class="wrap g2">
+    <div>
+      <h2>Why we build it</h2>
+      <p class="vision">Every computer does reliable AI work for the person who owns it, with no monthly bill.</p>
+    </div>
+    <ul class="values">
+      <li><b>Tested, not trusted.</b> Every step proves itself before it runs.</li>
+      <li><b>Yours.</b> Your machine, your data, your jobs.</li>
+      <li><b>Free at the core.</b> Open source for everyone, paid help for businesses.</li>
+      <li><b>Plain and honest.</b> Say what works and what does not.</li>
+      <li><b>Kept working.</b> We maintain what we sell.</li>
+    </ul>
+  </div>
+</section>
+
 <section class="band mint business" id="business">
   <div class="wrap">
-  <h2>Free for the public, help for businesses</h2>
-  <div class="g2">
-    <div class="price-card">
-      <h3>Free for everyone</h3>
-      <p style="margin:0">The program stays free and open source for the public.</p>
+    <h2>Free for the public, help for businesses</h2>
+    <div class="g2">
+      <div class="price-card">
+        <h3>Free for everyone</h3>
+        <p class="m0">The program, the starter routines and the source stay free and open source under Apache 2.0.</p>
+      </div>
+      <div class="price-card">
+        <h3>Custom builds and consulting, on request</h3>
+        <p class="m0">A job built for your business, or help setting one up. Details coming soon.</p>
+      </div>
     </div>
-    <div class="price-card">
-      <h3>For businesses</h3>
-      <p style="margin:0">Builds done for you, monthly modules that keep a job working, and consulting if you want it. Details and prices coming soon.</p>
+    <div class="price-card mt">
+      <h3>Business modules, coming with the store</h3>
+      <p>Maintained monthly modules for small businesses that keep their own books, and their bookkeepers. Every module drafts only, and a person reviews flagged items. Messages stay drafts, and a person sends them.</p>
+      <ul class="ticks">
+        <li>Invoices and receipts into a draft import file for your accounting program</li>
+        <li>Bank transaction categorization, with unsure items sent to a person</li>
+        <li>Unpaid-invoice chase: a three-step set of reminder drafts</li>
+        <li>A weekly KPI report from your spreadsheets</li>
+        <li>Proposal and quote drafts from a template and your job notes</li>
+      </ul>
+      <p class="small mt">Next, with an email connector: lead follow-up drafts, appointment reminders and client onboarding. Details and prices coming soon.</p>
     </div>
-  </div>
   </div>
 </section>
 </main>

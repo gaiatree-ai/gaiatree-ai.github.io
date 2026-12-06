@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>GaiaTree: measured so far</title>
 <meta name="description" content="What GaiaTree v0.2.0-alpha was measured to do on one desktop, December 4, 2026: saved tests by model and runtime, and piece by piece against the whole task in one request.">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -22,8 +24,8 @@
 
 <main class="band">
 <article class="doc">
-  <h1 style="margin:0 0 14px;max-width:none;text-align:left">Measured so far</h1>
-  <p class="lead" style="margin:0 0 10px;text-align:left">Everything here was measured on one desktop (Intel i7-12700KF, 64 GB RAM, an RTX 3070 with 8 GB and a TITAN V with 12 GB) on December 4, 2026. It is a first measurement, not a benchmark: one PC, one family of models, made-up jobs.</p>
+  <h1 class="doc-h1">Measured so far</h1>
+  <p class="lead doc-lead">Everything here was measured on one desktop (Intel i7-12700KF, 64 GB RAM, an RTX 3070 with 8 GB and a TITAN V with 12 GB) on December 4, 2026. It is a first measurement, not a benchmark: one PC, one family of models, made-up jobs.</p>
   <p class="small">Source, with the method and the full limits: <a href="https://github.com/gaiatree-ai/gaiatree/blob/main/docs/MEASUREMENTS.md">docs/MEASUREMENTS.md</a> in the GaiaTree repository.</p>
 
   <h2>In short</h2>
@@ -71,7 +73,7 @@
     </tbody>
   </table>
   </div>
-  <h3 style="margin-top:22px">How to read it</h3>
+  <h3 class="mt">How to read it</h3>
   <ul>
     <li>Where the task needs dates, counting or a table, piece by piece did better, although the whole request fit in memory easily.</li>
     <li>Where the task is only reading short items, the two ways scored the same here, and the whole request was faster for sorting. A list step can hand out several items together for that case; a job's own tests have to show it costs no accuracy.</li>
@@ -80,7 +82,7 @@
   <h3>Limits</h3>
   <p>One PC, one model, one made-up job; five rounds a way show that the result repeats, not how it spreads. The piece-by-piece tree is not perfect either: it said 7 notes need a reply where the answer key says 8.</p>
   <p class="small">The repository's measurements page also covers how close each card's size estimate came to the model server's own count.</p>
-  <div class="row" style="justify-content:flex-start;margin-top:26px"><a class="btn b1" href="index.html#get">Get GaiaTree, free</a><a class="btn b2" href="index.html">Back to the home page</a></div>
+  <div class="row start mt-lg"><a class="btn b1" href="index.html#get">Get GaiaTree, free</a><a class="btn b2" href="index.html">Back to the home page</a></div>
 </article>
 </main>
 
