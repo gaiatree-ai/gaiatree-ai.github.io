@@ -41,8 +41,8 @@
   </div>
 </section>
 
-<div class="mint tree-wrap" aria-labelledby="tree-cap">
-  <svg class="tree wide" viewBox="0 0 1000 490" role="img" aria-labelledby="tree-cap">
+<div class="mint tree-wrap">
+  <svg class="tree wide" viewBox="0 0 1000 490" role="img" aria-label="Diagram: an example job as a tree of steps" aria-describedby="tree-desc tree-cap">
     <g class="root"><rect x="260" y="8" width="480" height="70" rx="12"/><text x="500" y="37" text-anchor="middle" font-size="17" font-weight="700">Your job, typed once</text><text class="sub" x="500" y="61" text-anchor="middle">Each morning: read new files in a folder, pull out the facts I track</text></g>
     <path class="eg" data-seg="1" d="M500 78 V112"/>
     <path class="eg" data-seg="2" d="M500 166 V202"/>
@@ -74,7 +74,7 @@
     <text class="note" x="20" y="482">Your local model walks one path, one small question at a time, and ticks each step off.</text>
   </svg>
 
-  <svg class="tree tall" viewBox="0 0 360 700" role="img" aria-labelledby="tree-cap">
+  <svg class="tree tall" viewBox="0 0 360 700" role="img" aria-label="Diagram: an example job as a tree of steps" aria-describedby="tree-desc tree-cap">
     <g class="root"><rect x="10" y="8" width="340" height="86" rx="12"/><text x="180" y="36" text-anchor="middle" font-size="17" font-weight="700">Your job, typed once</text><text class="sub" x="180" y="60" text-anchor="middle">Each morning: read new files in a</text><text class="sub" x="180" y="80" text-anchor="middle">folder, pull out the facts I track</text></g>
     <path class="eg" data-seg="1" d="M180 94 V124"/>
     <path class="eg" data-seg="2" d="M180 178 V208"/>
@@ -106,6 +106,7 @@
     <text class="note" x="10" y="680">model walks one path and ticks it off.</text>
   </svg>
   <p class="caption"><button class="walk" type="button" id="walk" aria-pressed="false">Pause the walk</button></p>
+  <p class="caption small" id="tree-desc">The example job, step by step: each morning, list the new files and ask whether any exist. If no, note that nothing is new. If yes, take one file at a time, fill the fact fields, check them against limits, and save the facts. Each finished step is ticked off in a done-list.</p>
   <p class="caption small" id="tree-cap">A job drawn the way GaiaTree builds it: a tree of cards. Claude writes every card once, and a separate pass writes its tests. Your local model then walks one path, answering one small question at a time, and keeps a done-list. The job shown is a made-up example: GaiaTree ships with no jobs and builds only what you type.</p>
 </div>
 
@@ -251,7 +252,7 @@ powershell -ExecutionPolicy Bypass -File install.ps1</pre>
   <div class="wrap g2">
     <div>
       <h2>Why we build it</h2>
-      <p class="vision">Every computer does reliable AI work for the person who owns it, with no monthly bill.</p>
+      <p class="vision">Every computer does reliable AI work for the person who owns it.</p>
     </div>
     <ul class="values">
       <li><b>Tested, not trusted.</b> Every step proves itself before it runs.</li>
